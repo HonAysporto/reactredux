@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+p {
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: yellow;
+}
+
+.product_div {
+  border: 1px solid black;
+  box-shadow: 0px 0px 5px black;
+  margin: 8px 5px;
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  padding:5px 10px;
+  position: relative;
+}
+
+
+
+.product_div p{
+  font-size: 20px;
+}
+
+.product_div button{
+  position: absolute;
+  bottom: 5px;
+  right: 2px;
+  border: 1px solid black;
+  border-radius: 100%;
+  padding:  5px 10px;
+transition: ease-in-out .1s;
+}
+
+.product_div button:hover {
+  background-color: rgb(190, 190, 190);
+  cursor: pointer;
+}
+
+.header_div {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #acaaaa;
+    box-shadow: 0px 0px 5px 3px rgb(136, 136, 136) ;
+}
+
+.header_div .link{
+  text-decoration: none;
+  color: black;
+}
+
+.cart_div {
+    position: relative;
+}
+
+.cart_div  span{
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    color: red;
+    font-size: 20px;
+}
+
+.btn_div {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+
+}
+
+.btn_div button{
+     border: 1px solid black;
+  border-radius: 100%;
+  padding:  5px 10px;
+transition: ease-in-out .1s;
+}
+
+.cart_div2 {
+    position: relative;
+    width: 100px;
+    margin: 15px 5px;
+}
+
+.remove_btn {
+    position: absolute;
+    top: 1px;
+    right: 2px;
+    color: red;
+    border: none;
+   
+}
